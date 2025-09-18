@@ -1,0 +1,18 @@
+*.iml
+.gradle
+.kotlin
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Αποφεύγουμε την έκδοση cache φακέλων μέσα στο δέντρο πηγαίου κώδικα
+**/caches/
